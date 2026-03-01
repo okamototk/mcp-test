@@ -1,0 +1,27 @@
+:root {
+  color-scheme: light dark;
+  --color-background-primary: light-dark(#f7f4ef, #0e0f12);
+  --color-background-secondary: light-dark(#ffffff, #16181d);
+  --color-text-primary: light-dark(#1a1b1e, #f2f2f2);
+  --color-text-secondary: light-dark(#4a4f59, #c8cbd0);
+  --color-accent: light-dark(#f97316, #f97316);
+  --color-accent-soft: light-dark(#fff3e8, #2a1b10);
+  --border-radius-lg: 16px;
+  --border-radius-sm: 10px;
+  --shadow-elevated: 0 20px 60px rgba(12, 14, 18, 0.16);
+  --font-display: "Space Grotesk", var(--font-sans, "Helvetica Neue"), sans-serif;
+  --font-body: "IBM Plex Sans", var(--font-sans, "Helvetica Neue"), sans-serif;
+  --font-mono: var(--font-mono, "SFMono-Regular"), ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: var(--font-body);
+  color: var(--color-text-primary);
+}
